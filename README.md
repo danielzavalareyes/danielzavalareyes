@@ -15,3 +15,9 @@
 <p align="justify">Can an AI model trained on one patient cohort predict immunotherapy response in an independent study?</p>
 
 <p align="justify">I’m open to opportunities in <strong>bioinformatics, computational biology, and biomedical AI</strong>.</p>
+
+### Selected publication
+
+[Exosomal RNA biomarkers in acute lymphoblastic leukemia](https://pubmed.ncbi.nlm.nih.gov/40579001/) · *In Vivo* (2025)
+
+<p align="justify">As first author, I contributed to the study design, methodology, data analysis, and interpretation.</p>

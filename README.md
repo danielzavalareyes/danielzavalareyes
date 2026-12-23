@@ -2,15 +2,17 @@
 
 **Postdoctoral Researcher in Computational Immunology**
 
-<p align="justify">I study how CD8⁺ T cell exhaustion relates to immunotherapy response in breast cancer. I use <strong>Python and R</strong> to analyze single-cell RNA sequencing data.</p>
+<p align="justify">I study how CD8⁺ T cell exhaustion relates to immunotherapy response in breast cancer. I analyze single-cell RNA-seq data with <strong>Python and R</strong>.</p>
 
-### Research interests
+<p align="justify">I taught R and scRNA-seq analysis at a UASLP workshop.</p>
 
-- Computational immunology and cancer immunotherapy
-- Single-cell transcriptomics
-- Biomedical AI and model generalization
+### Methods and tools
 
-### A question I want to answer
+- **Single-cell analysis** · Cell clustering, PCA, UMAP and differential expression
+- **Public datasets** · TCGA and GEO
+- **AI platforms** · Google Cloud and Vertex AI
+
+### Research question
 
 <p align="justify">Can an AI model trained on one patient cohort predict immunotherapy response in an independent study?</p>
 
